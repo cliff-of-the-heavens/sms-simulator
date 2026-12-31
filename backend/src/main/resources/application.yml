@@ -3,13 +3,14 @@ server:
 
 spring:
   datasource:
-    url: jdbc:sqlite:${SMS_DATA_DIR:/data}/sms-simulator.db
+    url: jdbc:sqlite:${sms.data-dir}/sms-simulator.db
     driver-class-name: org.sqlite.JDBC
   sql:
     init:
       mode: always
 
 sms:
+  data-dir: ${SMS_DATA_DIR:./data}
   retention:
     enabled: ${SMS_RETENTION_ENABLED:true}
     days: ${SMS_RETENTION_DAYS:1}

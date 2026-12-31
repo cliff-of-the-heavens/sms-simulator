@@ -16,6 +16,7 @@ RUN mvn -q clean package -DskipTests
 FROM eclipse-temurin:21-jre
 WORKDIR /app
 RUN mkdir -p /data
+ENV SMS_DATA_DIR=/data
 COPY --from=backend-build /app/target/sms-simulator-1.0.0.jar app.jar
 EXPOSE 8080
 ENTRYPOINT ["java", "-jar", "app.jar"]

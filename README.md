@@ -43,4 +43,4 @@ Environment variables:
 - `SMS_RETENTION_ENABLED` default `true`
 - `SMS_RETENTION_DAYS` default `1`
 - `SMS_MAX_MESSAGES` default `10000`
-- `SMS_DATA_DIR` default `/data`
+- `SMS_DATA_DIR` default `./data` (`/data` in Docker), created if missing

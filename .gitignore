@@ -134,6 +134,8 @@ docker-volumes/
 exports/
 *.csv
 *.json
+!package.json
+!package-lock.json
 
 # Keep example/sample files if required
 !examples/

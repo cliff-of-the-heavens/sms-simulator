@@ -1,6 +1,7 @@
 services:
   sms-simulator:
     build: .
+    image: sms-simulator
     container_name: sms-simulator
     ports:
       - "8075:8080"
